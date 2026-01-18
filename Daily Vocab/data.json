@@ -10685,9 +10685,1192 @@
 "antonyms": ["apathetic", "indifferent"],
 "example_sentence": "She is an ardent learner.",
 "example_sentence_hinglish": "Woh bahut jazbaat se seekhti hai."
+},
+{
+"id": 901,
+"word": "abiding",
+"difficulty": "hard",
+"meaning_english": "Lasting for a long time.",
+"meaning_hinglish": "Lambe samay tak rehne wala.",
+"synonyms": ["lasting", "enduring", "permanent"],
+"antonyms": ["temporary", "brief"],
+"example_sentence": "She has an abiding love for books.",
+"example_sentence_hinglish": "Uska kitaabon ke liye gehra pyaar hai."
 }
-
-
-
-
+,
+{
+"id": 902,
+"word": "altruistic",
+"difficulty": "hard",
+"meaning_english": "Caring about others selflessly.",
+"meaning_hinglish": "Bina matlab dusron ki madad karna.",
+"synonyms": ["selfless", "generous", "kind"],
+"antonyms": ["selfish", "greedy"],
+"example_sentence": "His altruistic nature inspired many.",
+"example_sentence_hinglish": "Uski nishkaam soch ne sabko inspire kiya."
+}
+,
+{
+"id": 903,
+"word": "ambitious",
+"difficulty": "medium",
+"meaning_english": "Strongly wanting success.",
+"meaning_hinglish": "Bahut aage badhne ki iccha.",
+"synonyms": ["driven", "determined", "aspiring"],
+"antonyms": ["lazy", "content"],
+"example_sentence": "She is ambitious about her career.",
+"example_sentence_hinglish": "Woh apne career ko lekar ambitious hai."
+}
+,
+{
+"id": 904,
+"word": "assiduous",
+"difficulty": "hard",
+"meaning_english": "Very hardworking and careful.",
+"meaning_hinglish": "Bahut mehnati aur savdhaan.",
+"synonyms": ["diligent", "hardworking", "persistent"],
+"antonyms": ["lazy", "careless"],
+"example_sentence": "He is assiduous in his studies.",
+"example_sentence_hinglish": "Woh padhai mein bahut mehnati hai."
+}
+,
+{
+"id": 905,
+"word": "benevolent",
+"difficulty": "hard",
+"meaning_english": "Kind and well-meaning.",
+"meaning_hinglish": "Dayalu aur accha sochne wala.",
+"synonyms": ["kind", "generous", "charitable"],
+"antonyms": ["cruel", "unkind"],
+"example_sentence": "The king was benevolent.",
+"example_sentence_hinglish": "Raja dayalu tha."
+}
+,
+{
+"id": 906,
+"word": "cerebral",
+"difficulty": "hard",
+"meaning_english": "Related to thinking and intellect.",
+"meaning_hinglish": "Soch-vichaar se juda.",
+"synonyms": ["intellectual", "thoughtful", "mental"],
+"antonyms": ["emotional", "instinctive"],
+"example_sentence": "It was a cerebral discussion.",
+"example_sentence_hinglish": "Discussion kaafi intellectual thi."
+}
+,
+{
+"id": 907,
+"word": "cogent",
+"difficulty": "hard",
+"meaning_english": "Clear and convincing.",
+"meaning_hinglish": "Saaf aur convincing.",
+"synonyms": ["convincing", "persuasive", "sound"],
+"antonyms": ["weak", "unconvincing"],
+"example_sentence": "She gave a cogent argument.",
+"example_sentence_hinglish": "Usne ek strong argument diya."
+}
+,
+{
+"id": 908,
+"word": "contemplate",
+"difficulty": "hard",
+"meaning_english": "To think deeply.",
+"meaning_hinglish": "Gehrai se sochna.",
+"synonyms": ["ponder", "reflect", "consider"],
+"antonyms": ["ignore", "dismiss"],
+"example_sentence": "He contemplated his future.",
+"example_sentence_hinglish": "Usne apne future par gehrai se socha."
+}
+,
+{
+"id": 909,
+"word": "daunting",
+"difficulty": "medium",
+"meaning_english": "Seeming difficult to deal with.",
+"meaning_hinglish": "Dekh kar hi mushkil lagna.",
+"synonyms": ["intimidating", "challenging", "tough"],
+"antonyms": ["easy", "simple"],
+"example_sentence": "The task seemed daunting.",
+"example_sentence_hinglish": "Kaam dekh kar mushkil lag raha tha."
+}
+,
+{
+"id": 910,
+"word": "deft",
+"difficulty": "hard",
+"meaning_english": "Skillful and quick.",
+"meaning_hinglish": "Chalak aur skilled.",
+"synonyms": ["skillful", "nimble", "adept"],
+"antonyms": ["clumsy", "awkward"],
+"example_sentence": "He gave a deft response.",
+"example_sentence_hinglish": "Usne smart jawab diya."
+}
+,
+{
+"id": 911,
+"word": "eloquent",
+"difficulty": "medium",
+"meaning_english": "Fluent and expressive in speech.",
+"meaning_hinglish": "Achha aur prabhavshali bolna.",
+"synonyms": ["articulate", "expressive", "fluent"],
+"antonyms": ["inarticulate", "awkward"],
+"example_sentence": "She is an eloquent speaker.",
+"example_sentence_hinglish": "Woh ek achhi speaker hai."
+}
+,
+{
+"id": 912,
+"word": "emphatic",
+"difficulty": "hard",
+"meaning_english": "Expressed with force or clarity.",
+"meaning_hinglish": "Zor dekar kaha gaya.",
+"synonyms": ["forceful", "strong", "assertive"],
+"antonyms": ["weak", "uncertain"],
+"example_sentence": "He gave an emphatic reply.",
+"example_sentence_hinglish": "Usne zor dekar jawab diya."
+}
+,
+{
+"id": 913,
+"word": "enrich",
+"difficulty": "medium",
+"meaning_english": "To improve quality.",
+"meaning_hinglish": "Behtar banana.",
+"synonyms": ["enhance", "improve", "upgrade"],
+"antonyms": ["damage", "worsen"],
+"example_sentence": "Travel can enrich life.",
+"example_sentence_hinglish": "Travel life ko better banata hai."
+}
+,
+{
+"id": 914,
+"word": "exacting",
+"difficulty": "hard",
+"meaning_english": "Demanding much effort.",
+"meaning_hinglish": "Bahut zyada mehnat maangne wala.",
+"synonyms": ["demanding", "strict", "challenging"],
+"antonyms": ["easy", "lenient"],
+"example_sentence": "It was an exacting task.",
+"example_sentence_hinglish": "Kaam kaafi demanding tha."
+}
+,
+{
+"id": 915,
+"word": "exemplify",
+"difficulty": "hard",
+"meaning_english": "To be a typical example.",
+"meaning_hinglish": "Udaharan ke roop mein dikhana.",
+"synonyms": ["illustrate", "demonstrate", "represent"],
+"antonyms": ["contradict", "oppose"],
+"example_sentence": "She exemplifies discipline.",
+"example_sentence_hinglish": "Woh discipline ka example hai."
+}
+,
+{
+"id": 916,
+"word": "fathom",
+"difficulty": "hard",
+"meaning_english": "To understand deeply.",
+"meaning_hinglish": "Gehrai se samajhna.",
+"synonyms": ["understand", "grasp", "comprehend"],
+"antonyms": ["misunderstand", "ignore"],
+"example_sentence": "I cannot fathom his logic.",
+"example_sentence_hinglish": "Main uski logic samajh nahi pa raha."
+}
+,
+{
+"id": 917,
+"word": "formidable",
+"difficulty": "hard",
+"meaning_english": "Very powerful or difficult.",
+"meaning_hinglish": "Bahut zyada powerful ya mushkil.",
+"synonyms": ["powerful", "challenging", "intimidating"],
+"antonyms": ["weak", "easy"],
+"example_sentence": "She faced a formidable opponent.",
+"example_sentence_hinglish": "Usne ek strong opponent ka saamna kiya."
+}
+,
+{
+"id": 918,
+"word": "foster",
+"difficulty": "medium",
+"meaning_english": "To encourage growth.",
+"meaning_hinglish": "Badhaava dena.",
+"synonyms": ["encourage", "promote", "support"],
+"antonyms": ["discourage", "hinder"],
+"example_sentence": "Schools foster learning.",
+"example_sentence_hinglish": "Schools learning ko badhaava dete hain."
+}
+,
+{
+"id": 919,
+"word": "harness",
+"difficulty": "medium",
+"meaning_english": "To use effectively.",
+"meaning_hinglish": "Sahi tarah se use karna.",
+"synonyms": ["utilize", "use", "employ"],
+"antonyms": ["waste", "ignore"],
+"example_sentence": "We must harness technology.",
+"example_sentence_hinglish": "Hume technology ka sahi use karna chahiye."
+}
+,
+{
+"id": 920,
+"word": "impeccable",
+"difficulty": "hard",
+"meaning_english": "Perfect, without flaws.",
+"meaning_hinglish": "Bilkul perfect.",
+"synonyms": ["flawless", "perfect", "excellent"],
+"antonyms": ["faulty", "imperfect"],
+"example_sentence": "She has impeccable manners.",
+"example_sentence_hinglish": "Uske manners bilkul perfect hain."
+}
+,
+{
+"id": 921,
+"word": "induce",
+"difficulty": "medium",
+"meaning_english": "To cause something to happen.",
+"meaning_hinglish": "Kisi cheez ko hone par majboor karna.",
+"synonyms": ["cause", "trigger", "bring about"],
+"antonyms": ["prevent", "stop"],
+"example_sentence": "Stress can induce illness.",
+"example_sentence_hinglish": "Stress bimaari la sakta hai."
+}
+,
+{
+"id": 922,
+"word": "ingenious",
+"difficulty": "hard",
+"meaning_english": "Very clever and creative.",
+"meaning_hinglish": "Bahut hoshiyar aur creative.",
+"synonyms": ["clever", "innovative", "inventive"],
+"antonyms": ["dull", "simple"],
+"example_sentence": "It was an ingenious solution.",
+"example_sentence_hinglish": "Solution bahut creative tha."
+}
+,
+{
+"id": 923,
+"word": "inhibit",
+"difficulty": "hard",
+"meaning_english": "To slow down or prevent.",
+"meaning_hinglish": "Rokna ya kam karna.",
+"synonyms": ["restrict", "limit", "prevent"],
+"antonyms": ["encourage", "allow"],
+"example_sentence": "Fear can inhibit progress.",
+"example_sentence_hinglish": "Darr progress ko rokta hai."
+}
+,
+{
+"id": 924,
+"word": "intrepid",
+"difficulty": "hard",
+"meaning_english": "Fearless and brave.",
+"meaning_hinglish": "Nidar aur bahadur.",
+"synonyms": ["brave", "fearless", "bold"],
+"antonyms": ["cowardly", "afraid"],
+"example_sentence": "She is an intrepid explorer.",
+"example_sentence_hinglish": "Woh ek bahadur explorer hai."
+}
+,
+{
+"id": 925,
+"word": "lucid",
+"difficulty": "hard",
+"meaning_english": "Clear and understandable.",
+"meaning_hinglish": "Bilkul saaf aur samajhne layak.",
+"synonyms": ["clear", "coherent", "plain"],
+"antonyms": ["confusing", "unclear"],
+"example_sentence": "He gave a lucid explanation.",
+"example_sentence_hinglish": "Usne bilkul clear samjhaya."
+}
+,
+{
+"id": 926,
+"word": "measured",
+"difficulty": "medium",
+"meaning_english": "Careful and controlled.",
+"meaning_hinglish": "Soch samajh kar.",
+"synonyms": ["controlled", "calm", "thoughtful"],
+"antonyms": ["impulsive", "rash"],
+"example_sentence": "She gave a measured response.",
+"example_sentence_hinglish": "Usne soch samajh kar jawab diya."
+}
+,
+{
+"id": 927,
+"word": "oblivious",
+"difficulty": "hard",
+"meaning_english": "Not aware of surroundings.",
+"meaning_hinglish": "Bilkul dhyaan na hona.",
+"synonyms": ["unaware", "ignorant", "heedless"],
+"antonyms": ["aware", "alert"],
+"example_sentence": "He was oblivious to danger.",
+"example_sentence_hinglish": "Use khatre ka andaza nahi tha."
+}
+,
+{
+"id": 928,
+"word": "pertinent",
+"difficulty": "hard",
+"meaning_english": "Relevant to the matter.",
+"meaning_hinglish": "Seedha topic se juda.",
+"synonyms": ["relevant", "appropriate", "related"],
+"antonyms": ["irrelevant", "unrelated"],
+"example_sentence": "Ask pertinent questions.",
+"example_sentence_hinglish": "Relevant sawal poochho."
+}
+,
+{
+"id": 929,
+"word": "proactive",
+"difficulty": "medium",
+"meaning_english": "Taking action in advance.",
+"meaning_hinglish": "Pehle se action lena.",
+"synonyms": ["initiative", "forward-thinking", "active"],
+"antonyms": ["reactive", "passive"],
+"example_sentence": "She is proactive at work.",
+"example_sentence_hinglish": "Woh kaam mein proactive hai."
+}
+,
+{
+"id": 930,
+"word": "refine",
+"difficulty": "medium",
+"meaning_english": "To improve by small changes.",
+"meaning_hinglish": "Aur behtar banana.",
+"synonyms": ["improve", "polish", "enhance"],
+"antonyms": ["ruin", "damage"],
+"example_sentence": "He refined his skills.",
+"example_sentence_hinglish": "Usne apni skills ko aur behtar kiya."
+}
+,
+{
+"id": 931,
+"word": "robust",
+"difficulty": "medium",
+"meaning_english": "Strong and effective.",
+"meaning_hinglish": "Mazboot aur effective.",
+"synonyms": ["strong", "solid", "sturdy"],
+"antonyms": ["weak", "fragile"],
+"example_sentence": "They built a robust plan.",
+"example_sentence_hinglish": "Unhone ek strong plan banaya."
+}
+,
+{
+"id": 932,
+"word": "scrupulous",
+"difficulty": "hard",
+"meaning_english": "Very careful and ethical.",
+"meaning_hinglish": "Bahut imaandaar aur savdhaan.",
+"synonyms": ["ethical", "careful", "honest"],
+"antonyms": ["careless", "dishonest"],
+"example_sentence": "He is scrupulous in business.",
+"example_sentence_hinglish": "Woh business mein imaandaar hai."
+}
+,
+{
+"id": 933,
+"word": "succinct",
+"difficulty": "hard",
+"meaning_english": "Short and clear.",
+"meaning_hinglish": "Chhota aur saaf.",
+"synonyms": ["brief", "concise", "clear"],
+"antonyms": ["wordy", "long"],
+"example_sentence": "Give a succinct answer.",
+"example_sentence_hinglish": "Short aur clear jawab do."
+}
+,
+{
+"id": 934,
+"word": "tangible",
+"difficulty": "medium",
+"meaning_english": "Clear and real.",
+"meaning_hinglish": "Saaf aur mehsoos hone wala.",
+"synonyms": ["real", "concrete", "visible"],
+"antonyms": ["abstract", "unclear"],
+"example_sentence": "There were tangible results.",
+"example_sentence_hinglish": "Clear results dikh rahe the."
+}
+,
+{
+"id": 935,
+"word": "tenable",
+"difficulty": "hard",
+"meaning_english": "Able to be defended.",
+"meaning_hinglish": "Jise defend kiya ja sake.",
+"synonyms": ["defensible", "reasonable", "valid"],
+"antonyms": ["weak", "invalid"],
+"example_sentence": "His argument is tenable.",
+"example_sentence_hinglish": "Uski baat defend ki ja sakti hai."
+}
+,
+{
+"id": 936,
+"word": "unfaltering",
+"difficulty": "hard",
+"meaning_english": "Not weakening or hesitating.",
+"meaning_hinglish": "Bina lade.",
+"synonyms": ["steady", "firm", "resolute"],
+"antonyms": ["hesitant", "uncertain"],
+"example_sentence": "She showed unfaltering support.",
+"example_sentence_hinglish": "Usne poora support diya."
+}
+,
+{
+"id": 937,
+"word": "uplift",
+"difficulty": "medium",
+"meaning_english": "To raise emotionally.",
+"meaning_hinglish": "Hausla badhana.",
+"synonyms": ["encourage", "inspire", "motivate"],
+"antonyms": ["discourage", "depress"],
+"example_sentence": "Music can uplift mood.",
+"example_sentence_hinglish": "Music mood ko better karta hai."
+}
+,
+{
+"id": 938,
+"word": "vigilance",
+"difficulty": "hard",
+"meaning_english": "Careful watchfulness.",
+"meaning_hinglish": "Chaukasi.",
+"synonyms": ["alertness", "watchfulness", "caution"],
+"antonyms": ["carelessness", "neglect"],
+"example_sentence": "Security requires vigilance.",
+"example_sentence_hinglish": "Security ke liye chaukasi zaroori hai."
+}
+,
+{
+"id": 939,
+"word": "withstand",
+"difficulty": "medium",
+"meaning_english": "To resist pressure.",
+"meaning_hinglish": "Jhel paana.",
+"synonyms": ["endure", "resist", "bear"],
+"antonyms": ["collapse", "yield"],
+"example_sentence": "The bridge can withstand stress.",
+"example_sentence_hinglish": "Bridge pressure jhel sakta hai."
+}
+,
+{
+"id": 940,
+"word": "zeal",
+"difficulty": "medium",
+"meaning_english": "Great energy or enthusiasm.",
+"meaning_hinglish": "Josh aur utsaah.",
+"synonyms": ["enthusiasm", "passion", "eagerness"],
+"antonyms": ["apathy", "indifference"],
+"example_sentence": "She works with zeal.",
+"example_sentence_hinglish": "Woh josh ke saath kaam karti hai."
+}
+,
+{
+"id": 941,
+"word": "arduous",
+"difficulty": "hard",
+"meaning_english": "Very difficult and tiring.",
+"meaning_hinglish": "Bahut mushkil aur thaka dene wala.",
+"synonyms": ["difficult", "demanding", "tough"],
+"antonyms": ["easy", "simple"],
+"example_sentence": "It was an arduous journey.",
+"example_sentence_hinglish": "Safar bahut mushkil tha."
+}
+,
+{
+"id": 942,
+"word": "calibrated",
+"difficulty": "hard",
+"meaning_english": "Carefully adjusted.",
+"meaning_hinglish": "Dhyaan se set kiya gaya.",
+"synonyms": ["adjusted", "measured", "balanced"],
+"antonyms": ["misjudged", "random"],
+"example_sentence": "He gave a calibrated response.",
+"example_sentence_hinglish": "Usne soch samajh kar response diya."
+}
+,
+{
+"id": 943,
+"word": "consolidate",
+"difficulty": "hard",
+"meaning_english": "To combine and strengthen.",
+"meaning_hinglish": "Jod kar mazboot banana.",
+"synonyms": ["combine", "strengthen", "unite"],
+"antonyms": ["separate", "divide"],
+"example_sentence": "They consolidated their gains.",
+"example_sentence_hinglish": "Unhone apni jeet ko mazboot kiya."
+}
+,
+{
+"id": 944,
+"word": "discerning",
+"difficulty": "hard",
+"meaning_english": "Having good judgment.",
+"meaning_hinglish": "Achhi pehchaan rakhne wala.",
+"synonyms": ["perceptive", "wise", "sharp"],
+"antonyms": ["naive", "unaware"],
+"example_sentence": "She is a discerning reader.",
+"example_sentence_hinglish": "Woh samajhdaar reader hai."
+}
+,
+{
+"id": 945,
+"word": "expedite",
+"difficulty": "hard",
+"meaning_english": "To make something faster.",
+"meaning_hinglish": "Process ko tez karna.",
+"synonyms": ["speed up", "accelerate", "hasten"],
+"antonyms": ["delay", "slow"],
+"example_sentence": "Please expedite the process.",
+"example_sentence_hinglish": "Process ko jaldi complete karo."
+}
+,
+{
+"id": 946,
+"word": "fervent",
+"difficulty": "hard",
+"meaning_english": "Showing intense passion.",
+"meaning_hinglish": "Bahut jazbaati.",
+"synonyms": ["passionate", "intense", "ardent"],
+"antonyms": ["calm", "apathetic"],
+"example_sentence": "He is a fervent supporter.",
+"example_sentence_hinglish": "Woh bahut jazbaati supporter hai."
+}
+,
+{
+"id": 947,
+"word": "galvanize",
+"difficulty": "hard",
+"meaning_english": "To shock into action.",
+"meaning_hinglish": "Action lene par majboor karna.",
+"synonyms": ["motivate", "stimulate", "inspire"],
+"antonyms": ["discourage", "calm"],
+"example_sentence": "The speech galvanized the crowd.",
+"example_sentence_hinglish": "Speech ne crowd ko jaga diya."
+}
+,
+{
+"id": 948,
+"word": "holistic",
+"difficulty": "hard",
+"meaning_english": "Considering the whole picture.",
+"meaning_hinglish": "Poori tasveer ko dekhna.",
+"synonyms": ["complete", "overall", "integrated"],
+"antonyms": ["partial", "limited"],
+"example_sentence": "Take a holistic approach.",
+"example_sentence_hinglish": "Poori approach lo."
+}
+,
+{
+"id": 949,
+"word": "improvise",
+"difficulty": "medium",
+"meaning_english": "To act without planning.",
+"meaning_hinglish": "Bina planning ke kaam karna.",
+"synonyms": ["adapt", "adjust", "invent"],
+"antonyms": ["plan", "prepare"],
+"example_sentence": "He had to improvise.",
+"example_sentence_hinglish": "Use bina plan ke kaam karna pada."
+}
+,
+{
+"id": 950,
+"word": "judicious",
+"difficulty": "hard",
+"meaning_english": "Showing good sense.",
+"meaning_hinglish": "Samajhdari bhara.",
+"synonyms": ["wise", "prudent", "sensible"],
+"antonyms": ["foolish", "rash"],
+"example_sentence": "Be judicious with money.",
+"example_sentence_hinglish": "Paise samajhdari se kharch karo."
+}
+,
+{
+"id": 951,
+"word": "mettle",
+"difficulty": "hard",
+"meaning_english": "Ability to face difficulty.",
+"meaning_hinglish": "Himmat aur jazba.",
+"synonyms": ["courage", "spirit", "strength"],
+"antonyms": ["weakness", "fear"],
+"example_sentence": "She proved her mettle.",
+"example_sentence_hinglish": "Usne apni himmat dikhayi."
+}
+,
+{
+"id": 952,
+"word": "optimize",
+"difficulty": "medium",
+"meaning_english": "To make best use of.",
+"meaning_hinglish": "Sabse behtar use karna.",
+"synonyms": ["improve", "maximize", "enhance"],
+"antonyms": ["waste", "neglect"],
+"example_sentence": "Optimize your time.",
+"example_sentence_hinglish": "Time ka best use karo."
+}
+,
+{
+"id": 953,
+"word": "pragmatic",
+"difficulty": "hard",
+"meaning_english": "Practical and realistic.",
+"meaning_hinglish": "Practical soch wala.",
+"synonyms": ["practical", "realistic", "sensible"],
+"antonyms": ["idealistic", "theoretical"],
+"example_sentence": "He took a pragmatic view.",
+"example_sentence_hinglish": "Usne practical nazariya liya."
+}
+,
+{
+"id": 954,
+"word": "resonate",
+"difficulty": "hard",
+"meaning_english": "To have a strong effect.",
+"meaning_hinglish": "Gehra asar chhodna.",
+"synonyms": ["connect", "echo", "strike"],
+"antonyms": ["miss", "fail"],
+"example_sentence": "Her words resonated with me.",
+"example_sentence_hinglish": "Uski baat ka mujh par asar hua."
+}
+,
+{
+"id": 955,
+"word": "streamline",
+"difficulty": "medium",
+"meaning_english": "To make more efficient.",
+"meaning_hinglish": "Process ko simple banana.",
+"synonyms": ["simplify", "optimize", "improve"],
+"antonyms": ["complicate", "delay"],
+"example_sentence": "They streamlined operations.",
+"example_sentence_hinglish": "Unhone kaam ko simple banaya."
+}
+,
+{
+"id": 956,
+"word": "tenacious",
+"difficulty": "hard",
+"meaning_english": "Not giving up easily.",
+"meaning_hinglish": "Ziddi aur lagataar.",
+"synonyms": ["persistent", "determined", "resolute"],
+"antonyms": ["weak", "yielding"],
+"example_sentence": "She is tenacious.",
+"example_sentence_hinglish": "Woh haar nahi maanti."
+}
+,
+{
+"id": 957,
+"word": "unwavering",
+"difficulty": "hard",
+"meaning_english": "Not changing or weakening.",
+"meaning_hinglish": "Bina lade rehne wala.",
+"synonyms": ["steady", "firm", "constant"],
+"antonyms": ["uncertain", "wavering"],
+"example_sentence": "He showed unwavering faith.",
+"example_sentence_hinglish": "Usne poora vishwas dikhaya."
+}
+,
+{
+"id": 958,
+"word": "validate",
+"difficulty": "medium",
+"meaning_english": "To prove something is correct.",
+"meaning_hinglish": "Sahi sabit karna.",
+"synonyms": ["confirm", "verify", "approve"],
+"antonyms": ["reject", "invalidate"],
+"example_sentence": "The test validated the theory.",
+"example_sentence_hinglish": "Test ne theory ko sahi sabit kiya."
+}
+,
+{
+"id": 959,
+"word": "warrant",
+"difficulty": "hard",
+"meaning_english": "To justify or require.",
+"meaning_hinglish": "Zaroorat hona.",
+"synonyms": ["justify", "require", "deserve"],
+"antonyms": ["forbid", "oppose"],
+"example_sentence": "The situation warrants action.",
+"example_sentence_hinglish": "Situation action maangti hai."
+}
+,
+{
+"id": 960,
+"word": "zenith",
+"difficulty": "hard",
+"meaning_english": "The highest point.",
+"meaning_hinglish": "Sabse ucha star.",
+"synonyms": ["peak", "summit", "top"],
+"antonyms": ["bottom", "low"],
+"example_sentence": "He reached the zenith of success.",
+"example_sentence_hinglish": "Woh success ke peak par pahunch gaya."
+}
+,
+{
+"id": 961,
+"word": "apt",
+"difficulty": "medium",
+"meaning_english": "Suitable or appropriate.",
+"meaning_hinglish": "Bilkul sahi.",
+"synonyms": ["appropriate", "fitting", "suitable"],
+"antonyms": ["unsuitable", "wrong"],
+"example_sentence": "That was an apt reply.",
+"example_sentence_hinglish": "Woh bilkul sahi jawab tha."
+}
+,
+{
+"id": 962,
+"word": "converge",
+"difficulty": "hard",
+"meaning_english": "To come together.",
+"meaning_hinglish": "Ek jagah milna.",
+"synonyms": ["meet", "unite", "merge"],
+"antonyms": ["separate", "diverge"],
+"example_sentence": "Ideas began to converge.",
+"example_sentence_hinglish": "Ideas ek jaise hone lage."
+}
+,
+{
+"id": 963,
+"word": "deploy",
+"difficulty": "medium",
+"meaning_english": "To put into use.",
+"meaning_hinglish": "Use mein lana.",
+"synonyms": ["use", "apply", "implement"],
+"antonyms": ["withdraw", "remove"],
+"example_sentence": "They deployed new technology.",
+"example_sentence_hinglish": "Unhone nayi technology use ki."
+}
+,
+{
+"id": 964,
+"word": "emulate",
+"difficulty": "hard",
+"meaning_english": "To copy with admiration.",
+"meaning_hinglish": "Follow karna.",
+"synonyms": ["imitate", "copy", "follow"],
+"antonyms": ["ignore", "reject"],
+"example_sentence": "He emulates his mentor.",
+"example_sentence_hinglish": "Woh apne mentor ko follow karta hai."
+}
+,
+{
+"id": 965,
+"word": "fortitude",
+"difficulty": "hard",
+"meaning_english": "Strength in difficult times.",
+"meaning_hinglish": "Mushkil waqt ki himmat.",
+"synonyms": ["courage", "strength", "resilience"],
+"antonyms": ["weakness", "fear"],
+"example_sentence": "She showed great fortitude.",
+"example_sentence_hinglish": "Usne bahut himmat dikhayi."
+}
+,
+{
+"id": 966,
+"word": "invoke",
+"difficulty": "hard",
+"meaning_english": "To call upon something.",
+"meaning_hinglish": "Sahara lena.",
+"synonyms": ["call upon", "cite", "use"],
+"antonyms": ["ignore", "dismiss"],
+"example_sentence": "He invoked the law.",
+"example_sentence_hinglish": "Usne kanoon ka sahara liya."
+}
+,
+{
+"id": 967,
+"word": "leverage",
+"difficulty": "medium",
+"meaning_english": "To use advantageously.",
+"meaning_hinglish": "Faida uthana.",
+"synonyms": ["utilize", "exploit", "use"],
+"antonyms": ["waste", "neglect"],
+"example_sentence": "Leverage your strengths.",
+"example_sentence_hinglish": "Apni strengths ka faida uthao."
+}
+,
+{
+"id": 968,
+"word": "moderate",
+"difficulty": "medium",
+"meaning_english": "Within reasonable limits.",
+"meaning_hinglish": "Na zyada na kam.",
+"synonyms": ["balanced", "reasonable", "controlled"],
+"antonyms": ["extreme", "excessive"],
+"example_sentence": "Keep expectations moderate.",
+"example_sentence_hinglish": "Expectations ko limit mein rakho."
+}
+,
+{
+"id": 969,
+"word": "nuance",
+"difficulty": "hard",
+"meaning_english": "A small difference in meaning.",
+"meaning_hinglish": "Halka sa antar.",
+"synonyms": ["subtlety", "shade", "variation"],
+"antonyms": ["obviousness", "clarity"],
+"example_sentence": "Language has many nuances.",
+"example_sentence_hinglish": "Language mein chhote antar hote hain."
+}
+,
+{
+"id": 970,
+"word": "orchestrate",
+"difficulty": "hard",
+"meaning_english": "To plan carefully.",
+"meaning_hinglish": "Soch samajh kar plan karna.",
+"synonyms": ["organize", "arrange", "coordinate"],
+"antonyms": ["disorganize", "disrupt"],
+"example_sentence": "They orchestrated the event.",
+"example_sentence_hinglish": "Unhone event ko ache se plan kiya."
+}
+,
+{
+"id": 971,
+"word": "precede",
+"difficulty": "medium",
+"meaning_english": "To come before.",
+"meaning_hinglish": "Pehle aana.",
+"synonyms": ["come before", "lead", "anticipate"],
+"antonyms": ["follow", "succeed"],
+"example_sentence": "A warning preceded the action.",
+"example_sentence_hinglish": "Action se pehle warning aayi."
+}
+,
+{
+"id": 972,
+"word": "reconcile",
+"difficulty": "hard",
+"meaning_english": "To restore friendly relations.",
+"meaning_hinglish": "Sulah karna.",
+"synonyms": ["settle", "resolve", "harmonize"],
+"antonyms": ["conflict", "separate"],
+"example_sentence": "They reconciled after years.",
+"example_sentence_hinglish": "Saalon baad unki sulah hui."
+}
+,
+{
+"id": 973,
+"word": "salient",
+"difficulty": "hard",
+"meaning_english": "Most noticeable or important.",
+"meaning_hinglish": "Sabse zaroori point.",
+"synonyms": ["important", "prominent", "notable"],
+"antonyms": ["minor", "trivial"],
+"example_sentence": "He highlighted salient facts.",
+"example_sentence_hinglish": "Usne zaroori points bataye."
+}
+,
+{
+"id": 974,
+"word": "temper",
+"difficulty": "hard",
+"meaning_english": "To soften or moderate.",
+"meaning_hinglish": "Thoda kam karna.",
+"synonyms": ["moderate", "soften", "control"],
+"antonyms": ["intensify", "worsen"],
+"example_sentence": "Temper your anger.",
+"example_sentence_hinglish": "Apne gusse ko control karo."
+}
+,
+{
+"id": 975,
+"word": "unify",
+"difficulty": "medium",
+"meaning_english": "To bring together.",
+"meaning_hinglish": "Ek saath lana.",
+"synonyms": ["unite", "combine", "merge"],
+"antonyms": ["divide", "separate"],
+"example_sentence": "The leader unified the team.",
+"example_sentence_hinglish": "Leader ne team ko ek saath laaya."
+}
+,
+{
+"id": 976,
+"word": "viable",
+"difficulty": "medium",
+"meaning_english": "Capable of success.",
+"meaning_hinglish": "Kaamyaab ho sakta hai.",
+"synonyms": ["feasible", "workable", "practical"],
+"antonyms": ["impossible", "unworkable"],
+"example_sentence": "It is a viable plan.",
+"example_sentence_hinglish": "Yeh ek workable plan hai."
+}
+,
+{
+"id": 977,
+"word": "withhold",
+"difficulty": "medium",
+"meaning_english": "To keep back.",
+"meaning_hinglish": "Rok kar rakhna.",
+"synonyms": ["retain", "hold back", "keep"],
+"antonyms": ["give", "release"],
+"example_sentence": "They withheld information.",
+"example_sentence_hinglish": "Unhone information roki."
+}
+,
+{
+"id": 978,
+"word": "yield",
+"difficulty": "medium",
+"meaning_english": "To produce or give way.",
+"meaning_hinglish": "Paida karna ya jhukna.",
+"synonyms": ["produce", "give", "surrender"],
+"antonyms": ["resist", "withhold"],
+"example_sentence": "Hard work yields results.",
+"example_sentence_hinglish": "Mehnat result deti hai."
+}
+,
+{
+"id": 979,
+"word": "zen-like",
+"difficulty": "hard",
+"meaning_english": "Calm and peaceful.",
+"meaning_hinglish": "Bilkul shaant.",
+"synonyms": ["calm", "peaceful", "tranquil"],
+"antonyms": ["agitated", "stressed"],
+"example_sentence": "He remained zen-like.",
+"example_sentence_hinglish": "Woh bilkul shaant raha."
+}
+,
+{
+"id": 980,
+"word": "bolster",
+"difficulty": "hard",
+"meaning_english": "To support or strengthen.",
+"meaning_hinglish": "Mazboot banana.",
+"synonyms": ["strengthen", "support", "reinforce"],
+"antonyms": ["weaken", "undermine"],
+"example_sentence": "Data bolstered the claim.",
+"example_sentence_hinglish": "Data ne claim ko mazboot kiya."
+}
+,
+{
+"id": 981,
+"word": "coalesce",
+"difficulty": "hard",
+"meaning_english": "To come together as one.",
+"meaning_hinglish": "Ek saath judna.",
+"synonyms": ["merge", "unite", "combine"],
+"antonyms": ["separate", "divide"],
+"example_sentence": "Ideas coalesced into a plan.",
+"example_sentence_hinglish": "Ideas milkar plan bane."
+}
+,
+{
+"id": 982,
+"word": "diffuse",
+"difficulty": "hard",
+"meaning_english": "To spread out.",
+"meaning_hinglish": "Phaila dena.",
+"synonyms": ["spread", "disperse", "scatter"],
+"antonyms": ["concentrate", "gather"],
+"example_sentence": "Light diffused softly.",
+"example_sentence_hinglish": "Roshni dheere phaili."
+}
+,
+{
+"id": 983,
+"word": "elevate",
+"difficulty": "medium",
+"meaning_english": "To raise or improve.",
+"meaning_hinglish": "Upar uthana.",
+"synonyms": ["raise", "improve", "lift"],
+"antonyms": ["lower", "reduce"],
+"example_sentence": "Music elevates mood.",
+"example_sentence_hinglish": "Music mood ko uplift karta hai."
+}
+,
+{
+"id": 984,
+"word": "exert",
+"difficulty": "medium",
+"meaning_english": "To apply effort.",
+"meaning_hinglish": "Zor lagana.",
+"synonyms": ["apply", "use", "exercise"],
+"antonyms": ["relax", "rest"],
+"example_sentence": "He exerted pressure.",
+"example_sentence_hinglish": "Usne zor lagaya."
+}
+,
+{
+"id": 985,
+"word": "facilitate",
+"difficulty": "hard",
+"meaning_english": "To make easier.",
+"meaning_hinglish": "Aasaan banana.",
+"synonyms": ["ease", "assist", "enable"],
+"antonyms": ["hinder", "obstruct"],
+"example_sentence": "Technology facilitates learning.",
+"example_sentence_hinglish": "Technology learning ko aasaan banati hai."
+}
+,
+{
+"id": 986,
+"word": "harbinger",
+"difficulty": "hard",
+"meaning_english": "A sign of something coming.",
+"meaning_hinglish": "Aane wali cheez ka sanket.",
+"synonyms": ["sign", "indicator", "forerunner"],
+"antonyms": ["ending", "conclusion"],
+"example_sentence": "Dark clouds are a harbinger of rain.",
+"example_sentence_hinglish": "Kale badal baarish ka sanket hain."
+}
+,
+{
+"id": 987,
+"word": "illuminate",
+"difficulty": "medium",
+"meaning_english": "To light up or explain.",
+"meaning_hinglish": "Roshni dalna ya samjhana.",
+"synonyms": ["light", "clarify", "explain"],
+"antonyms": ["darken", "confuse"],
+"example_sentence": "She illuminated the topic.",
+"example_sentence_hinglish": "Usne topic ko clear kiya."
+}
+,
+{
+"id": 988,
+"word": "mobilize",
+"difficulty": "hard",
+"meaning_english": "To organize for action.",
+"meaning_hinglish": "Action ke liye taiyaar karna.",
+"synonyms": ["organize", "activate", "assemble"],
+"antonyms": ["disband", "demobilize"],
+"example_sentence": "They mobilized resources.",
+"example_sentence_hinglish": "Unhone resources tayaar kiye."
+}
+,
+{
+"id": 989,
+"word": "navigate",
+"difficulty": "medium",
+"meaning_english": "To find a way through.",
+"meaning_hinglish": "Raasta nikaalna.",
+"synonyms": ["guide", "manage", "steer"],
+"antonyms": ["lose", "misguide"],
+"example_sentence": "He navigated challenges well.",
+"example_sentence_hinglish": "Usne challenges achhe se handle kiye."
+}
+,
+{
+"id": 990,
+"word": "overarching",
+"difficulty": "hard",
+"meaning_english": "Including everything.",
+"meaning_hinglish": "Sabko cover karne wala.",
+"synonyms": ["comprehensive", "overall", "broad"],
+"antonyms": ["narrow", "limited"],
+"example_sentence": "We need an overarching plan.",
+"example_sentence_hinglish": "Hume ek overall plan chahiye."
+}
+,
+{
+"id": 991,
+"word": "persevere",
+"difficulty": "medium",
+"meaning_english": "To keep trying.",
+"meaning_hinglish": "Lagataar koshish karna.",
+"synonyms": ["persist", "continue", "endure"],
+"antonyms": ["quit", "give up"],
+"example_sentence": "Persevere despite failure.",
+"example_sentence_hinglish": "Failure ke bawajood koshish jaari rakho."
+}
+,
+{
+"id": 992,
+"word": "reinvigorate",
+"difficulty": "hard",
+"meaning_english": "To give new energy.",
+"meaning_hinglish": "Nayi taakat dena.",
+"synonyms": ["refresh", "revive", "energize"],
+"antonyms": ["exhaust", "weaken"],
+"example_sentence": "The break reinvigorated him.",
+"example_sentence_hinglish": "Break ne use fresh kar diya."
+}
+,
+{
+"id": 993,
+"word": "safeguard",
+"difficulty": "medium",
+"meaning_english": "To protect from harm.",
+"meaning_hinglish": "Suraksha karna.",
+"synonyms": ["protect", "secure", "defend"],
+"antonyms": ["endanger", "risk"],
+"example_sentence": "Safeguard your data.",
+"example_sentence_hinglish": "Apna data safe rakho."
+}
+,
+{
+"id": 994,
+"word": "transformative",
+"difficulty": "hard",
+"meaning_english": "Causing major change.",
+"meaning_hinglish": "Badlav laane wala.",
+"synonyms": ["changing", "revolutionary", "impactful"],
+"antonyms": ["unchanging", "minor"],
+"example_sentence": "Education is transformative.",
+"example_sentence_hinglish": "Education zindagi badal deta hai."
+}
+,
+{
+"id": 995,
+"word": "underscore",
+"difficulty": "hard",
+"meaning_english": "To emphasize.",
+"meaning_hinglish": "Zor dena.",
+"synonyms": ["emphasize", "highlight", "stress"],
+"antonyms": ["downplay", "ignore"],
+"example_sentence": "This underscores the importance.",
+"example_sentence_hinglish": "Yeh importance ko dikhata hai."
+}
+,
+{
+"id": 996,
+"word": "vie",
+"difficulty": "hard",
+"meaning_english": "To compete eagerly.",
+"meaning_hinglish": "Pratiyogita karna.",
+"synonyms": ["compete", "contend", "rival"],
+"antonyms": ["cooperate", "withdraw"],
+"example_sentence": "They vied for attention.",
+"example_sentence_hinglish": "Woh attention ke liye compete kar rahe the."
+}
+,
+{
+"id": 997,
+"word": "withstand",
+"difficulty": "medium",
+"meaning_english": "To resist pressure.",
+"meaning_hinglish": "Jhel paana.",
+"synonyms": ["endure", "resist", "bear"],
+"antonyms": ["collapse", "yield"],
+"example_sentence": "The wall can withstand force.",
+"example_sentence_hinglish": "Deewar force jhel sakti hai."
+}
+,
+{
+"id": 998,
+"word": "yearning",
+"difficulty": "medium",
+"meaning_english": "A deep desire.",
+"meaning_hinglish": "Gehri ichha.",
+"synonyms": ["longing", "desire", "craving"],
+"antonyms": ["contentment", "satisfaction"],
+"example_sentence": "He felt a yearning for home.",
+"example_sentence_hinglish": "Use ghar ki yaad aa rahi thi."
+}
+,
+{
+"id": 999,
+"word": "zealous",
+"difficulty": "hard",
+"meaning_english": "Full of strong enthusiasm.",
+"meaning_hinglish": "Bahut josh wala.",
+"synonyms": ["enthusiastic", "passionate", "eager"],
+"antonyms": ["apathetic", "indifferent"],
+"example_sentence": "She is zealous about learning.",
+"example_sentence_hinglish": "Woh seekhne ko lekar bahut josh mein hai."
+}
 ]
